@@ -79,7 +79,32 @@
   "did:plc:utjqeerknwjbwj7kq5sfxi6o",
   "did:plc:z7wxpz7durgkc3auyeznwteb",
   "did:plc:wu7py577qmkvwnap3xwaiirr",
-  "did:plc:oys4zwbrkd4yy3y2bc2d7gee"
+  "did:plc:oys4zwbrkd4yy3y2bc2d7gee",
+  "did:plc:yrfjhgcm5oihxfc5hssmgbn7",
+  "did:plc:tvzjjafxg6ymrb3m6y7wl3bf",
+  "did:plc:2arsn3ab3kctlris7ogdkdsh",
+  "did:plc:54lkj2aahvzb2ik3e27ualq5",
+  "did:plc:5dstaxttxqwyg6xwijn43jl2",
+  "did:plc:3poayu2fbxxwzmei3v7os4eb",
+  "did:plc:2cnqaajan64o72obuc5kbl4p",
+  "did:plc:gi7xtzxoxlinh2myszhep5ci",
+  "did:plc:erhto7jgllvcgrcwcanjnl44",
+  "did:plc:vrpf7ocny5sbb76lvnnqg4lo",
+  "did:plc:t7yfvr663z5hunuau2lutuco",
+  "did:plc:npc5qsxvxqgqrwl27xyopzw4",
+  "did:plc:ufxb4bhfsoup5l35y3wr5rhy",
+  "did:plc:xkz4vaoc7a6oza4vk3uj4a6b",
+  "did:plc:gfc3fxnsktajpvycwgzf7syo",
+  "did:plc:cjvbe3cxrz6rnwbgcwdv33fu",
+  "did:plc:jan2cvxe3gb5fjk6nilz5eu3",
+  "did:plc:k2sgmkgz4oravwdl5p63inyi",
+  "did:plc:wpedcpvqldnmuuklpdhy4ddt",
+  "did:plc:azmxlwtlfmxgopihesuxkkcn",
+  "did:plc:7k4vfws3kkxokmrg5co7n2b6",
+  "did:plc:gz6yrxjd7dkcy7p53omgsspd",
+  "did:plc:6ee2hmsv6x4aiemuzhjlsoot",
+  "did:plc:nfbwcdhfmbrbhomcxqil2rui",
+  "did:plc:kv5ld4izipvg5spaqyfgntb7"
  ],
  "runs": [
   {
@@ -99,6 +124,12 @@
    "new": 25,
    "followers": 2,
    "follows": 81
+  },
+  {
+   "at": "2026-11-28 22:36",
+   "new": 25,
+   "followers": 3,
+   "follows": 106
   }
  ]
 }
