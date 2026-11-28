@@ -11,7 +11,8 @@
    "calc-wedding",
    "bf3",
    "calc-house",
-   "calc-rentbuy"
+   "calc-rentbuy",
+   "calc-car"
   ],
   "log": [
    {
@@ -68,6 +69,11 @@
     "id": "calc-rentbuy",
     "at": "2026-11-28T20:31+00:00",
     "ref": "at://did:plc:zdcfjww3ovhunpscu54ynnke/app.bsky.feed.post/3n3fkbpmqah2z"
+   },
+   {
+    "id": "calc-car",
+    "at": "2026-11-28T23:38+00:00",
+    "ref": "at://did:plc:zdcfjww3ovhunpscu54ynnke/app.bsky.feed.post/3n3fupykmpx2z"
    }
   ]
  },
@@ -83,7 +89,8 @@
    "calc-wedding",
    "bf3",
    "calc-house",
-   "calc-rentbuy"
+   "calc-rentbuy",
+   "calc-car"
   ],
   "log": [
    {
@@ -140,6 +147,11 @@
     "id": "calc-rentbuy",
     "at": "2026-11-28T20:31+00:00",
     "ref": "https://mastodon.social/@digitalworldslab/117695963792659506"
+   },
+   {
+    "id": "calc-car",
+    "at": "2026-11-28T23:38+00:00",
+    "ref": "https://mastodon.social/@digitalworldslab/117696698864828933"
    }
   ]
  }
