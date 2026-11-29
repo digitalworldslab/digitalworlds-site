@@ -13,7 +13,8 @@
    "calc-house",
    "calc-rentbuy",
    "calc-car",
-   "bf4"
+   "bf4",
+   "g-snowball"
   ],
   "log": [
    {
@@ -80,6 +81,11 @@
     "id": "bf4",
     "at": "2026-11-29T16:17+00:00",
     "ref": "at://did:plc:zdcfjww3ovhunpscu54ynnke/app.bsky.feed.post/3n3hmliufv62c"
+   },
+   {
+    "id": "g-snowball",
+    "at": "2026-11-29T20:51+00:00",
+    "ref": "at://did:plc:zdcfjww3ovhunpscu54ynnke/app.bsky.feed.post/3n3i3vb2mtm2t"
    }
   ]
  },
@@ -97,7 +103,8 @@
    "calc-house",
    "calc-rentbuy",
    "calc-car",
-   "bf4"
+   "bf4",
+   "g-snowball"
   ],
   "log": [
    {
@@ -164,6 +171,11 @@
     "id": "bf4",
     "at": "2026-11-29T16:18+00:00",
     "ref": "https://mastodon.social/@digitalworldslab/117700629668913215"
+   },
+   {
+    "id": "g-snowball",
+    "at": "2026-11-29T20:51+00:00",
+    "ref": "https://mastodon.social/@digitalworldslab/117701706635279106"
    }
   ]
  }
