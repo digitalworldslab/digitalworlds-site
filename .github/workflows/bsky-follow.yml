@@ -1,7 +1,6 @@
 name: Bluesky audience (daily follows)
 on:
-  schedule:
-    - cron: "35 16 * * *"   # 17:35 Warsaw
+  # schedule removed 1 Dec 2026: Bluesky stopped (project decision); manual runs only
   workflow_dispatch:
     inputs:
       max_follows:
