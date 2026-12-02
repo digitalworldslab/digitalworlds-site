@@ -134,7 +134,8 @@
    "bf5",
    "g-emergency",
    "g-minpay",
-   "g-zerobased"
+   "g-zerobased",
+   "g-couples"
   ],
   "log": [
    {
@@ -236,6 +237,11 @@
     "id": "g-zerobased",
     "at": "2026-12-02T11:16+00:00",
     "ref": "https://mastodon.social/@digitalworldslab/117716432440791244"
+   },
+   {
+    "id": "g-couples",
+    "at": "2026-12-02T15:05+00:00",
+    "ref": "https://mastodon.social/@digitalworldslab/117717330727332777"
    }
   ]
  }
