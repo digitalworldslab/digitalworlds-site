@@ -133,7 +133,8 @@
    "g-sinking",
    "bf5",
    "g-emergency",
-   "g-minpay"
+   "g-minpay",
+   "g-zerobased"
   ],
   "log": [
    {
@@ -230,6 +231,11 @@
     "id": "g-minpay",
     "at": "2026-12-02T04:32+00:00",
     "ref": "https://mastodon.social/@digitalworldslab/117714841976772977"
+   },
+   {
+    "id": "g-zerobased",
+    "at": "2026-12-02T11:16+00:00",
+    "ref": "https://mastodon.social/@digitalworldslab/117716432440791244"
    }
   ]
  }
