@@ -137,7 +137,8 @@
    "g-zerobased",
    "g-couples",
    "g-networth",
-   "g-52week"
+   "g-52week",
+   "g-10k"
   ],
   "log": [
    {
@@ -254,6 +255,11 @@
     "id": "g-52week",
     "at": "2026-12-03T15:16+00:00",
     "ref": "https://mastodon.social/@digitalworldslab/117723038699371556"
+   },
+   {
+    "id": "g-10k",
+    "at": "2026-12-03T19:30+00:00",
+    "ref": "https://mastodon.social/@digitalworldslab/117724034843932130"
    }
   ]
  }
