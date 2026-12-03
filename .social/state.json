@@ -135,7 +135,8 @@
    "g-emergency",
    "g-minpay",
    "g-zerobased",
-   "g-couples"
+   "g-couples",
+   "g-networth"
   ],
   "log": [
    {
@@ -242,6 +243,11 @@
     "id": "g-couples",
     "at": "2026-12-02T15:05+00:00",
     "ref": "https://mastodon.social/@digitalworldslab/117717330727332777"
+   },
+   {
+    "id": "g-networth",
+    "at": "2026-12-03T09:05+00:00",
+    "ref": "https://mastodon.social/@digitalworldslab/117721577746054773"
    }
   ]
  }
