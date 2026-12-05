@@ -142,7 +142,8 @@
    "g-reset",
    "g-paycheck",
    "g-xmas",
-   "g-market"
+   "g-market",
+   "g-etsyfees"
   ],
   "log": [
    {
@@ -284,6 +285,11 @@
     "id": "g-market",
     "at": "2026-12-05T16:24+00:00",
     "ref": "https://mastodon.social/@digitalworldslab/117734627701005986"
+   },
+   {
+    "id": "g-etsyfees",
+    "at": "2026-12-05T20:50+00:00",
+    "ref": "https://mastodon.social/@digitalworldslab/117735676934301067"
    }
   ]
  }
