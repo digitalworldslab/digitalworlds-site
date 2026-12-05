@@ -140,7 +140,8 @@
    "g-52week",
    "g-10k",
    "g-reset",
-   "g-paycheck"
+   "g-paycheck",
+   "g-xmas"
   ],
   "log": [
    {
@@ -272,6 +273,11 @@
     "id": "g-paycheck",
     "at": "2026-12-04T21:09+00:00",
     "ref": "https://mastodon.social/@digitalworldslab/117730087323365844"
+   },
+   {
+    "id": "g-xmas",
+    "at": "2026-12-05T00:54+00:00",
+    "ref": "https://mastodon.social/@digitalworldslab/117730972327621287"
    }
   ]
  }
