@@ -144,7 +144,8 @@
    "g-xmas",
    "g-market",
    "g-etsyfees",
-   "g-freelance"
+   "g-freelance",
+   "g-weddingcut"
   ],
   "log": [
    {
@@ -296,6 +297,11 @@
     "id": "g-freelance",
     "at": "2026-12-05T23:59+00:00",
     "ref": "https://mastodon.social/@digitalworldslab/117736418255195065"
+   },
+   {
+    "id": "g-weddingcut",
+    "at": "2026-12-06T16:24+00:00",
+    "ref": "https://mastodon.social/@digitalworldslab/117740292340630270"
    }
   ]
  }
