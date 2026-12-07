@@ -147,7 +147,8 @@
    "g-freelance",
    "g-weddingcut",
    "g-notion",
-   "g-coloring"
+   "g-coloring",
+   "t-debt"
   ],
   "log": [
    {
@@ -314,6 +315,11 @@
     "id": "g-coloring",
     "at": "2026-12-07T00:09+00:00",
     "ref": "https://mastodon.social/@digitalworldslab/117742121523088535"
+   },
+   {
+    "id": "t-debt",
+    "at": "2026-12-07T20:48+00:00",
+    "ref": "https://mastodon.social/@digitalworldslab/117746990992179986"
    }
   ]
  }
