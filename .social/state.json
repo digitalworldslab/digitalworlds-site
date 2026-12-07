@@ -146,7 +146,8 @@
    "g-etsyfees",
    "g-freelance",
    "g-weddingcut",
-   "g-notion"
+   "g-notion",
+   "g-coloring"
   ],
   "log": [
    {
@@ -308,6 +309,11 @@
     "id": "g-notion",
     "at": "2026-12-06T20:53+00:00",
     "ref": "https://mastodon.social/@digitalworldslab/117741348085660713"
+   },
+   {
+    "id": "g-coloring",
+    "at": "2026-12-07T00:09+00:00",
+    "ref": "https://mastodon.social/@digitalworldslab/117742121523088535"
    }
   ]
  }
