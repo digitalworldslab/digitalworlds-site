@@ -150,7 +150,8 @@
    "g-coloring",
    "t-debt",
    "t-budget",
-   "t-club"
+   "t-club",
+   "t-notion-free"
   ],
   "log": [
    {
@@ -332,6 +333,11 @@
     "id": "t-club",
     "at": "2026-12-08T06:05+00:00",
     "ref": "https://mastodon.social/@digitalworldslab/117749180208148139"
+   },
+   {
+    "id": "t-notion-free",
+    "at": "2026-12-08T19:33+00:00",
+    "ref": "https://mastodon.social/@digitalworldslab/117752358127824130"
    }
   ]
  }
