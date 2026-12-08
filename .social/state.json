@@ -148,7 +148,8 @@
    "g-weddingcut",
    "g-notion",
    "g-coloring",
-   "t-debt"
+   "t-debt",
+   "t-budget"
   ],
   "log": [
    {
@@ -320,6 +321,11 @@
     "id": "t-debt",
     "at": "2026-12-07T20:48+00:00",
     "ref": "https://mastodon.social/@digitalworldslab/117746990992179986"
+   },
+   {
+    "id": "t-budget",
+    "at": "2026-12-08T02:31+00:00",
+    "ref": "https://mastodon.social/@digitalworldslab/117748340920990201"
    }
   ]
  }
