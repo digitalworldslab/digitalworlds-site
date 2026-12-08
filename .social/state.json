@@ -151,7 +151,8 @@
    "t-debt",
    "t-budget",
    "t-club",
-   "t-notion-free"
+   "t-notion-free",
+   "pl-budzet"
   ],
   "log": [
    {
@@ -338,6 +339,11 @@
     "id": "t-notion-free",
     "at": "2026-12-08T19:33+00:00",
     "ref": "https://mastodon.social/@digitalworldslab/117752358127824130"
+   },
+   {
+    "id": "pl-budzet",
+    "at": "2026-12-08T23:45+00:00",
+    "ref": "https://mastodon.social/@digitalworldslab/117753348336094282"
    }
   ]
  }
