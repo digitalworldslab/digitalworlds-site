@@ -152,7 +152,8 @@
    "t-budget",
    "t-club",
    "t-notion-free",
-   "pl-budzet"
+   "pl-budzet",
+   "pl-zdrowotna"
   ],
   "log": [
    {
@@ -344,6 +345,11 @@
     "id": "pl-budzet",
     "at": "2026-12-08T23:45+00:00",
     "ref": "https://mastodon.social/@digitalworldslab/117753348336094282"
+   },
+   {
+    "id": "pl-zdrowotna",
+    "at": "2026-12-09T03:41+00:00",
+    "ref": "https://mastodon.social/@digitalworldslab/117754277718339706"
    }
   ]
  }
