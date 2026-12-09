@@ -153,7 +153,8 @@
    "t-club",
    "t-notion-free",
    "pl-budzet",
-   "pl-zdrowotna"
+   "pl-zdrowotna",
+   "pl-ryczalt"
   ],
   "log": [
    {
@@ -350,6 +351,11 @@
     "id": "pl-zdrowotna",
     "at": "2026-12-09T03:41+00:00",
     "ref": "https://mastodon.social/@digitalworldslab/117754277718339706"
+   },
+   {
+    "id": "pl-ryczalt",
+    "at": "2026-12-09T22:28+00:00",
+    "ref": "https://mastodon.social/@digitalworldslab/117758711040507167"
    }
   ]
  }
