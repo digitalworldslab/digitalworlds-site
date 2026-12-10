@@ -155,7 +155,8 @@
    "pl-budzet",
    "pl-zdrowotna",
    "pl-ryczalt",
-   "pl-nierej"
+   "pl-nierej",
+   "pl-koperty"
   ],
   "log": [
    {
@@ -362,6 +363,11 @@
     "id": "pl-nierej",
     "at": "2026-12-10T03:34+00:00",
     "ref": "https://mastodon.social/@digitalworldslab/117759913914323317"
+   },
+   {
+    "id": "pl-koperty",
+    "at": "2026-12-10T07:35+00:00",
+    "ref": "https://mastodon.social/@digitalworldslab/117760861673045595"
    }
   ]
  }
