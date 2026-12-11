@@ -158,7 +158,8 @@
    "pl-nierej",
    "pl-koperty",
    "pl-52",
-   "pl-kula"
+   "pl-kula",
+   "pl-jdg"
   ],
   "log": [
    {
@@ -380,6 +381,11 @@
     "id": "pl-kula",
     "at": "2026-12-11T06:07+00:00",
     "ref": "https://mastodon.social/@digitalworldslab/117766176377389772"
+   },
+   {
+    "id": "pl-jdg",
+    "at": "2026-12-11T09:10+00:00",
+    "ref": "https://mastodon.social/@digitalworldslab/117766897453086630"
    }
   ]
  }
