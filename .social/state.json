@@ -156,7 +156,8 @@
    "pl-zdrowotna",
    "pl-ryczalt",
    "pl-nierej",
-   "pl-koperty"
+   "pl-koperty",
+   "pl-52"
   ],
   "log": [
    {
@@ -368,6 +369,11 @@
     "id": "pl-koperty",
     "at": "2026-12-10T07:35+00:00",
     "ref": "https://mastodon.social/@digitalworldslab/117760861673045595"
+   },
+   {
+    "id": "pl-52",
+    "at": "2026-12-11T00:14+00:00",
+    "ref": "https://mastodon.social/@digitalworldslab/117764786913467953"
    }
   ]
  }
