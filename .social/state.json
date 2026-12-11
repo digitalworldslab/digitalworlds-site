@@ -157,7 +157,8 @@
    "pl-ryczalt",
    "pl-nierej",
    "pl-koperty",
-   "pl-52"
+   "pl-52",
+   "pl-kula"
   ],
   "log": [
    {
@@ -374,6 +375,11 @@
     "id": "pl-52",
     "at": "2026-12-11T00:14+00:00",
     "ref": "https://mastodon.social/@digitalworldslab/117764786913467953"
+   },
+   {
+    "id": "pl-kula",
+    "at": "2026-12-11T06:07+00:00",
+    "ref": "https://mastodon.social/@digitalworldslab/117766176377389772"
    }
   ]
  }
