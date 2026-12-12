@@ -159,7 +159,8 @@
    "pl-koperty",
    "pl-52",
    "pl-kula",
-   "pl-jdg"
+   "pl-jdg",
+   "de-haushaltsbuch"
   ],
   "log": [
    {
@@ -386,6 +387,11 @@
     "id": "pl-jdg",
     "at": "2026-12-11T09:10+00:00",
     "ref": "https://mastodon.social/@digitalworldslab/117766897453086630"
+   },
+   {
+    "id": "de-haushaltsbuch",
+    "at": "2026-12-12T00:32+00:00",
+    "ref": "https://mastodon.social/@digitalworldslab/117770522118516346"
    }
   ]
  }
