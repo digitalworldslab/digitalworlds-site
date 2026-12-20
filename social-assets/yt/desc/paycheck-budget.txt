@@ -1,0 +1,25 @@
+How to budget by paycheck instead of by month, step by step, with a full year of real numbers: paid 1,650 every two weeks, 26 paychecks, every bill matched to the paycheck that has to cover it.
+
+In this example:
+• Paycheck 2 (22 Jan) has to cover rent due 1 Feb: 1,390 of bills, so it's 190 short
+• The tightest paycheck is 1 Oct: rent + quarterly car insurance = 1,835 of bills, 635 short
+• Fix: carry money forward from the paycheck before and build a small buffer
+• April and October have 3 paydays: 2,570 left before saving instead of ~1,400
+
+Free guide, budget by paycheck: https://digitalworlds.cc/holiday/budget-by-paycheck/
+Paycheck Budget spreadsheet (Google Sheets + Excel, every 2 weeks or twice a month, short paychecks flagged): https://digitalworldslab.etsy.com/listing/4618129002
+
+Chapters
+0:00 Budget by paycheck, not by month
+0:24 Step 1: Five quick answers
+0:44 Step 2: Bills with due days
+1:08 Step 3: Which paycheck pays what
+1:34 The pattern: short, then plenty
+1:55 Step 4: Fix it in advance
+2:17 Step 5: The bonus months
+2:40 Your year at a glance
+2:57 Free guide
+
+Example numbers only. A planning tool, not financial advice. Voice is AI-generated.
+
+#paycheckbudget #budgeting #biweeklybudget
