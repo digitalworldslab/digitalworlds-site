@@ -33,9 +33,10 @@ BRAND_SUFFIX = re.compile(r"\s*[|–-]\s*Digital Worlds Lab\s*$")
 # Pages that are the same content in another language.
 HREFLANG = [
     {"en": "/club/", "pl": "/klub/"},
-    {"en": "/guides/debt-snowball-vs-avalanche/", "pl": "/kula-sniezna-czy-lawina/"},
-    {"en": "/guides/52-week-savings-challenge/", "pl": "/wyzwanie-52-tygodni/"},
+    {"en": "/guides/debt-snowball-vs-avalanche/", "pl": "/kula-sniezna-czy-lawina/", "de": "/de/schuldenschneeball-rechner/"},
+    {"en": "/guides/52-week-savings-challenge/", "pl": "/wyzwanie-52-tygodni/", "de": "/de/52-wochen-challenge/"},
     {"pl": "/pl/", "de": "/de/"},
+    {"en": "/guides/how-much-emergency-fund/", "de": "/de/notgroschen-rechner/"},
     {"en": "/guides/no-spend-challenge-2027/", "pl": "/wyzwanie-bez-wydawania/", "de": "/de/no-spend-challenge/"},
     {"en": "/guides/cash-stuffing-budget-2027/", "pl": "/metoda-kopertowa/", "de": "/de/umschlagmethode-rechner/"},
 ]
@@ -62,7 +63,7 @@ CLUSTERS = {
     "pl": ["/pl/", "/kalkulator-budzetu-domowego/", "/wyzwanie-bez-wydawania/", "/limit-dzialalnosci-nierejestrowanej-2027/", "/ksef-2027-mala-firma/", "/najem-prywatny-2027/", "/budzet-domowy-excel/", "/metoda-kopertowa/", "/kula-sniezna-czy-lawina/",
            "/wyzwanie-52-tygodni/", "/klub/", "/arkusz-jdg/", "/ryczalt-czy-liniowy/",
            "/skladka-zdrowotna-jdg/", "/dzialalnosc-nierejestrowana-limit-2026/"],
-    "de": ["/de/", "/de/umschlagmethode-rechner/", "/de/no-spend-challenge/"],
+    "de": ["/de/", "/de/schuldenschneeball-rechner/", "/de/notgroschen-rechner/", "/de/52-wochen-challenge/", "/de/umschlagmethode-rechner/", "/de/no-spend-challenge/"],
     "newyear": ["/guides/budget-template-2027/", "/guides/cash-stuffing-budget-2027/", "/guides/no-spend-challenge-2027/",
                 "/guides/financial-goals-2027/", "/guides/subscription-audit/", "/holiday/new-year-budget-reset-2027/",
                 "/holiday/january-savings-challenge/", "/guides/single-parent-budget/"],
