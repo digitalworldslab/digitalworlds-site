@@ -80,6 +80,13 @@ def logo():
 
 # Hand-written text for pages where the H1 does not make a good card: url -> (pill, headline, line)
 OVERRIDES = {
+    "/uk/": ("FREE UK TOOLS", "Self Assessment 2025/26", "Calculators, deadlines and checklist before 31 Jan"),
+    "/uk/self-assessment-deadline-2027/": ("DEADLINE", "Self Assessment: 31 January 2027", "Countdown + what to do this week"),
+    "/uk/sole-trader-tax-calculator/": ("FREE CALCULATOR", "Sole trader tax 2025/26", "Income Tax + Class 4 NI on your profit"),
+    "/uk/payments-on-account-calculator/": ("FREE CALCULATOR", "Payments on account", "What to pay on 31 Jan and 31 Jul 2027"),
+    "/uk/self-assessment-penalty-calculator/": ("FREE CALCULATOR", "Late Self Assessment penalty", "£100, then £10 a day: see your total"),
+    "/uk/trading-allowance-calculator/": ("FREE CALCULATOR", "£1,000 allowance or expenses?", "See which one saves you more tax"),
+    "/uk/sa103s-boxes-explained/": ("STEP BY STEP", "SA103S box by box", "The short self-employment pages explained"),
     "/limit-dzialalnosci-nierejestrowanej-2027/": ("DARMOWY KALKULATOR", "Limit działalności nierejestrowanej 2027",
                                                    "11 137,50 zł na kwartał. Ile jeszcze możesz zarobić?"),
     "/klub/": ("ABONAMENT", "Klub Arkuszy: wszystkie arkusze w jednym miejscu", "Budżet, długi, JDG · 7 dni za darmo"),
