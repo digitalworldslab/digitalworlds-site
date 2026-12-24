@@ -63,7 +63,7 @@ CLUSTERS = {
     "pl": ["/pl/", "/kalkulator-budzetu-domowego/", "/wyzwanie-bez-wydawania/", "/limit-dzialalnosci-nierejestrowanej-2027/", "/ksef-2027-mala-firma/", "/najem-prywatny-2027/", "/budzet-domowy-excel/", "/metoda-kopertowa/", "/kula-sniezna-czy-lawina/",
            "/wyzwanie-52-tygodni/", "/klub/", "/arkusz-jdg/", "/ryczalt-czy-liniowy/",
            "/skladka-zdrowotna-jdg/", "/dzialalnosc-nierejestrowana-limit-2026/"],
-    "de": ["/de/", "/de/schuldenschneeball-rechner/", "/de/notgroschen-rechner/", "/de/52-wochen-challenge/", "/de/umschlagmethode-rechner/", "/de/no-spend-challenge/"],
+    "de": ["/de/", "/de/schuldenschneeball-rechner/", "/de/notgroschen-rechner/", "/de/52-wochen-challenge/", "/de/umschlagmethode-rechner/", "/de/no-spend-challenge/", "/de/werbungskosten-rechner/", "/de/kleinunternehmer-rechner/"],
     "uk": ["/uk/", "/uk/self-assessment-deadline-2027/", "/uk/sole-trader-tax-calculator/", "/uk/payments-on-account-calculator/",
            "/uk/self-assessment-penalty-calculator/", "/uk/trading-allowance-calculator/", "/uk/sa103s-boxes-explained/"],
     "newyear": ["/guides/budget-template-2027/", "/guides/cash-stuffing-budget-2027/", "/guides/no-spend-challenge-2027/",

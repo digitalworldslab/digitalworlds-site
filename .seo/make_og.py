@@ -98,6 +98,8 @@ OVERRIDES = {
     "/de/no-spend-challenge/": ("KOSTENLOS", "No-Spend-Januar 2027", "Regeln, Tracker zum Ausdrucken und Spar-Rechner"),
     "/de/schuldenschneeball-rechner/": ("KOSTENLOSER RECHNER", "Schneeball oder Lawine?", "Schuldenfrei-Datum und Zinsen vergleichen"),
     "/de/notgroschen-rechner/": ("KOSTENLOSER RECHNER", "Notgroschen-Rechner", "Wie hoch sollte dein Notgroschen sein?"),
+    "/de/werbungskosten-rechner/": ("KOSTENLOSER RECHNER", "Werbungskosten 2026", "0,38 € ab dem ersten Kilometer"),
+    "/de/kleinunternehmer-rechner/": ("KOSTENLOSER RECHNER", "Noch Kleinunternehmer?", "25.000 € / 100.000 € prüfen"),
     "/de/52-wochen-challenge/": ("ZUM AUSDRUCKEN", "52-Wochen-Challenge 2027", "1.378 € in einem Jahr sparen"),
     "/guides/bill-payment-calendar/": ("FREE TOOL", "Bill due date calendar", "See every bill on its due day, print the month"),
     "/guides/budget-template-2027/": ("FREE TEMPLATE", "Free 2027 Budget Template", "Fill in online, print or download as CSV"),
