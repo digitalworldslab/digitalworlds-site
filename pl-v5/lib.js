@@ -18,3 +18,14 @@ for(const u of urls){const b=await (await fetch(u)).blob();const f=new File([b],
 let ins=document.querySelectorAll('input[name=listing-media-upload]');let inp=ins[1]||document.querySelectorAll('input[type=file]')[0];inp.files=dt.files;inp.dispatchEvent(new Event('change',{bubbles:true}));await sl(5000);}
 return document.querySelectorAll('[aria-roledescription=sortable]').length;
 };
+window.__all=async function(i){
+const sl=ms=>new Promise(r=>setTimeout(r,ms));const o=window.__L[i];
+const t=await window.__fill(o);
+const b=[...document.querySelectorAll('button')].find(b=>b.innerText.trim()=='Usuń wszystko');if(b){b.click();await sl(1000);[...document.querySelectorAll('[role=dialog] button, .wt-overlay button')].filter(x=>x.offsetParent&&x.innerText.trim()=='Usuń wszystko').pop().click();await sl(2000);}
+const n=await window.__photos(o.photos);
+const z=[...document.querySelectorAll('*')].find(x=>x.childElementCount==0&&/\.zip$/.test(x.textContent.trim()));let zn='none';
+if(z){zn=z.textContent.trim();let p=z,btn=null;for(let k=0;k<6&&!btn;k++){p=p.parentElement;btn=[...p.querySelectorAll('button')].find(b=>/Usuń/.test(b.innerText+b.getAttribute('aria-label')));}if(btn)btn.click();await sl(800);}
+if(o.n==8){const s=document.querySelector('#shop-section-select');const op=[...s.options].find(x=>x.text.includes('Bundles'));Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype,'value').set.call(s,op.value);s.dispatchEvent(new Event('change',{bubbles:true}));}
+const imgs=[...document.querySelectorAll('[aria-roledescription=sortable] img')].length;
+return t.slice(0,8)+' photos='+imgs+' removedZip='+zn+' zipLeft='+/\.zip/.test(document.body.innerText);
+};
